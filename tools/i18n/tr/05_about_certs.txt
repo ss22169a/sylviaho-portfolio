@@ -117,3 +117,6 @@
 [c52d81c3] <span class="kcard-label">數據與 AI</span><span class="kcard-num" data-count="1">1</span>
 [7fe31138] <span class="kcard-label">市場研究與產品</span><span class="kcard-num" data-count="4">4</span>
 [dc8a9785] 學習歷程共獲得 11 張證照，涵蓋數據與 AI、市場研究、行銷分析和設計。
+[13386b2c] <span class="tag">AI 輔助分析</span><span class="tag">研究與內容產出</span><span class="tag">Vibe coding</span>
+[1d21acad] =
+[be16f892] <a class="btn-sm btn-sm-dark" href="https://coursera.org/verify/professional-cert/A92MY220BR2H" target="_blank" rel="noopener">驗證
