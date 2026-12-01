@@ -120,3 +120,11 @@
 [13386b2c] <span class="tag">AI 輔助分析</span><span class="tag">研究與內容產出</span><span class="tag">Vibe coding</span>
 [1d21acad] =
 [be16f892] <a class="btn-sm btn-sm-dark" href="https://coursera.org/verify/professional-cert/A92MY220BR2H" target="_blank" rel="noopener">驗證
+[426db487] <span class="kcard-label">全部證照</span><span class="kcard-num" data-count="12">12</span>
+[5d936b93] <span class="kcard-label">數據與 AI</span><span class="kcard-num" data-count="2">2</span>
+[237dc7be] 學習歷程共獲得 12 張證照，涵蓋數據與 AI、市場研究、行銷分析和設計。
+[9c4b7421] <span class="cert-date">2026 年 12 月</span>
+[54f0a17b] =
+[2114944f] =
+[d7be3a3f] <span class="tag">AI 能力</span><span class="tag">AI 限制</span>
+[d8c71115] <a class="btn-sm btn-sm-dark" href="https://academy.claude.com/verify/791f356c5d45e89cd2553de7d30ff906" target="_blank" rel="noopener">驗證
