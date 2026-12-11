@@ -2,7 +2,7 @@
 [51d0ca09] 案例研究 | Sylvia Ho
 [139fe690] <a href="index.html" class="nav-item">總覽</a>⏎<a href="projects.html" class="nav-item">分析專案</a>⏎<a href="work.html" class="nav-item active" aria-current="page"><span class="nav-ind" aria-hidden="true"></span><span class="arrow">→</span>案例研究</a>⏎<a href="ai.html" class="nav-item">我怎麼用 AI</a>⏎<a href="about.html" class="nav-item">關於我</a>⏎<a href="certifications.html" class="nav-item">證照</a>⏎<a href="resume.html" class="nav-item">履歷</a>
 [43a94b1c] 案例研究
-[1f40cd80] 商業問題 → 資料 → 洞察 → 決策 → 成果。
+[1555f2de] 商業問題 → 資料與方法 → 關鍵發現 → 決策 → 成果。
 [d666f6d7] <span class="case-kicker">車用售後零件品牌 · Amazon 美國站</span>
 [8ca92b4e] 漏斗分析</span>
 [98b6fda8] 職務<b>專案經理</b>
@@ -25,7 +25,7 @@
 [6c8e1748] <span class="case-kicker">e-Vehicle Semiconductor · MEMS 氫氣感測 · 2026 · 進行中</span>
 [04df181f] 市場情報</span>
 [d1fa9ac4] 期間<b>2026 年 11 月 – 至今</b>
-[ce75ff0e] 工具<b>Sheets、規格書、IEA 與產業資料</b>
+[bdd7996b] 工具<b>Google Sheets、規格書、IEA 與產業資料</b>
 [e49fa600] 狀態<b>第三方驗證進行中</b>
 [9d86bbc4] 新的 MEMS 氫氣偵測器應該先鎖定哪些氫能市場？在嚴格的來源分級下，今天能對外說哪些經過驗證的主張？
 [adac3f60] 從 141 個來源建了一份 17 個分頁的市場追蹤表：MEMS 與氫氣感測市場規模（每個來源的 CAGR 都重新計算一次）、需求指標（FCEV 銷量、在路車輛數、加氫站、法規）並交叉比對來源、25 家廠商與六種感測原理，以及每個競品的上市階段。
@@ -36,7 +36,7 @@
 [636d12d6] 第三方驗證進行中。上市主張已分成「現在可以說」和「等測試結果出來再說」兩類，結果一到，素材就能用。
 [de0f0a1d] <a class="btn btn-dark case-cta" href="case-hydrogen-evidence.html">看完整案例與數據儀表板 <span>→</span></a>
 [34cffef9] <span class="case-kicker">SecuX · 硬體資安 · 2025</span>
-[a8d6f783] 市場進入策略</span>
+[ed6f9c97] GTM 策略</span>
 [b12f8563] 職務<b>行銷專案經理</b>
 [7e675a3f] 期間<b>約 4–5 個月 · 2025</b>
 [17520259] 工具<b>Google Trends、SEMrush、問卷</b>
@@ -78,7 +78,7 @@
 [16a06d8a] <span class="kcard-label">零售 O2O</span><span class="kcard-num">06</span>
 [12ef7347] <span class="case-kicker">車用售後零件品牌 · Amazon 美國站 · AI 產品</span>
 [c25a7ded] <span class="tag tag-orange">AI 產品</span><span class="tag ">人機協作</span><span class="tag ">Amazon 美國站</span>
-[1853cc07] AI 工作流</span>
+[87855b0c] AI 流程</span>
 [157e535f] 工具<b>Windsor.ai、Google Ads Scripts、LLM Agent</b>
 [4dfa0e74] 每天看報表、調整廣告很花時間，900 多個料號中賠錢的商品也常常很晚才被發現。
 [77757380] 廣告與 Amazon 數據自動匯進同一份表；有明確標準的用固定規則提醒，需要判斷的（例如是不是同一料號）交給 AI。
