@@ -82,3 +82,4 @@
 [4bb95f54] 料號
 [b728affe] Google Ads 看不到 Amazon 的購買，所以沒有使用它自己的轉換欄位；結果都來自 Seller Central。追蹤表有四天的資料重複，讓天數變多；上面的成長數字已用修正後的天數計算。匯率以 1 美元兌 32 新台幣換算；本頁金額以指數呈現。
 [a223b634] 案例 01 加碼／停損儀表板（Looker Studio）
+[59c29cad] <a href="work.html#amazon-paid-search" class="back-link"><span aria-hidden="true">←</span> 案例研究</a>⏎<span class="case-kicker">車用售後零件品牌 · Amazon 美國站</span>
