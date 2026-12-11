@@ -62,7 +62,7 @@
 [a5d462c0] <em>①</em>開發／樣品
 [72a07f2d] <span>（未追蹤）</span>
 [f7253fbe] <em>②</em>已上市，小量
-[a17c37fb] <b>e-Vehicle</b><span>MEMS 氫氣偵測器</span>
+[dd1a5cd5] <b>e-Vehicle</b><span>MEMS 氫氣感測器</span>
 [9ba71a67] <b>Infineon</b><span>XENSIV TCI-B（車規）</span>
 [0666cd03] <b>New Cosmos</b><span>CSD-04/05 模組</span>
 [19707619] <em>③</em>透過代理商銷售
