@@ -10,7 +10,7 @@
 [5bbea1b1] 工具<b>Google Ads、Windsor.ai、Looker Studio</b>
 [303abb77] 結果<b>流量品質 ×4，尚未損益兩平 → 訂出加碼／停損規則</b>
 [c7911ed6] 商業問題
-[0b9cc0a7] 能否透過站外 Google Ads 在 Amazon 北美市場獲得好的轉換？
+[491b0a4d] 能否透過站外 Google Ads 在 Amazon 美國站獲得好的轉換？
 [6e591940] 資料與方法
 [187e85db] 把每天的廣告花費、點擊和 Amazon 的瀏覽、訂單串在一起，跟投廣告前四週比較；再算出「廣告費花多少才不會虧本」，並對照市場缺貨需求與競品價格。
 [c68a7eda] 關鍵發現
