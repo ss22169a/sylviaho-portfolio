@@ -92,4 +92,4 @@
 [4aa0d531] <span class="case-kicker">車用售後零件品牌 · Amazon 美國站 · AI 流程設計</span>
 
 [910473f4] <span class="tag tag-orange">競品比價</span><span class="tag ">人機協作</span><span class="tag ">Amazon 美國站</span>
-[1df55ff4] 建立價格競爭力監測，將預算集中於具價格競爭力的品項
+[1df55ff4] 建立比價監測，預算集中到價格有競爭力的品項
