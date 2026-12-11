@@ -6,7 +6,7 @@
 [61ee5bc7] <strong>Sylvia Ho</strong><small>台灣新竹</small>
 [98b5ff9d] <span class="eyebrow">行銷與 GTM 策略專家 · 台灣新竹</span>
 [c3f347cd] 洞察市場、<br />擬定策略，<br />並推動產品順利上市
-[8c13d35b] 擁有 10 年產品與市場推廣經驗，前 8 年做 UI/UX、數據分析與品牌洞察，近 2 年專注在車用 IC 與產品、潔淨能源、硬體資安的專案管理。現任奕微科半導體專案經理，主導車用零件美國市場與 MEMS 氫氣感測器拓展；我用 LLM Agent 做模型模擬和快速驗證，建儀表板、分析策略，Go-to-Market 從規劃做到執行。
+[8b720bea] 擁有 10 年產品與市場推廣經驗，前 8 年做 UI/UX、數據分析與品牌洞察，近 2 年專注在車用 IC 與產品、潔淨能源、硬體資安的專案管理。現任奕微科（e-Vehicle Semiconductor）專案經理，主導車用零件美國市場與 MEMS 氫氣感測器拓展；我用 LLM Agent 做模型模擬和快速驗證，建儀表板、分析策略，Go-to-Market（GTM）從規劃做到執行。
 [8d2f39b1] <a href="work.html" class="btn btn-dark">看案例研究 <span>→</span></a>⏎<a href="resume.html" class="btn btn-light">履歷</a>
 [89438070] <span class="stat-num skill">市場情報</span>
 [233580ed] <span class="stat-num skill">漏斗分析</span>
@@ -17,7 +17,7 @@
 [cc0849c0] Google 搜尋廣告真的能帶動 Amazon 站內銷售嗎？
 [458a719c] 車用售後零件品牌 · Amazon 美國站
 [9ad824c4] <span class="tag tag-blue">漏斗分析</span><span class="tag ">車用零件</span><span class="tag ">Amazon 美國站</span>
-[c4e62b18] MEMS 氫氣感測器 Go-to-Market 策略
+[68a6ea88] MEMS 氫氣感測器 GTM 策略
 [192c129b] e-Vehicle Semiconductor · MEMS 氫氣感測 · 2026 · 進行中
 [fc12f852] <span class="tag tag-lime">市場情報</span><span class="tag ">半導體</span><span class="tag ">進行中</span>
 [cb4843b8] 在 Amazon 北美市場推出第一款 PUF + FIDO 安全金鑰：怎麼做定位？
@@ -55,7 +55,7 @@
 [678ce32c] <span class="bar" style="--c:var(--orange)"></span><b>BLANK SPACE</b><small>共同創辦人<br />2020 年 12 月 – 2024 年 7 月</small>
 [e04f8511] <span class="bar" style="--c:var(--gray)"></span><b>加州椰子、連成鞋業</b><small>視覺設計與電商<br />2016 – 2020</small>
 [d69b0bcc] 想談合作，歡迎來信。只想聊電影也可以。
-[86f0d909] 市場情報 · 市場進入規劃 · 整合行銷 · 行銷分析
+[56e50676] 市場情報 · GTM 規劃 · 整合行銷 · 行銷分析
 [0c714b63] <a href="mailto:werr2010@gmail.com" class="btn btn-dark">聯絡我 <span>→</span></a>
 [055a15e9] <a href="mailto:werr2010@gmail.com">werr2010@gmail.com</a><a href="https://www.linkedin.com/in/zi-yin-ho-4795a02a6/">LinkedIn</a><a href="resume.html">履歷</a>
 [f219971d] 履歷 PDF ↓
