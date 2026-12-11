@@ -2,7 +2,7 @@
 [65469573] 分析專案 | Sylvia Ho
 [62e329ef] <a href="index.html" class="nav-item">總覽</a>⏎<a href="projects.html" class="nav-item active" aria-current="page"><span class="nav-ind" aria-hidden="true"></span><span class="arrow">→</span>分析專案</a>⏎<a href="work.html" class="nav-item">案例研究</a>⏎<a href="ai.html" class="nav-item">我怎麼用 AI</a>⏎<a href="about.html" class="nav-item">關於我</a>⏎<a href="certifications.html" class="nav-item">證照</a>⏎<a href="resume.html" class="nav-item">履歷</a>
 [3323f974] 分析專案
-[3c957daf] 這些是我覺得問題有意思、自己動手做的研究內容。將查詢語法、假設和限制都寫出來；只呈現占比或指數。部分內容已去識別化。
+[3c957daf] 這些是我覺得問題有意思、自己動手做的研究內容。查詢語法、假設和限制我都寫出來，數字只呈現占比或指數。部分內容已去識別化。
 [0dffffae] <span class="kcard-label">電商</span><span class="kcard-num">06</span>
 [0ffbc7f0] <span class="kcard-label">汽車零件</span><span class="kcard-num">03</span>
 [8083d360] <span class="kcard-label">氫能市場與設備</span><span class="kcard-num">01</span>
@@ -26,7 +26,7 @@
 [4f9f3c12] <span class="case-kicker">對應：Amazon</span>
 [0e6b187f] 車子零件料號齊全，但為什麼轉換率仍低落？
 [68383c88] <span class="tag tag-orange">分析完成</span><span class="tag">電商</span><span class="tag">汽車零件</span>
-[fb85db42] 在 Amazon 販售品相足夠，銷售狀況不佳的情況，認為問題出在需求、價格、庫存，還是商品頁本身？優化的優先順序又是？
+[fb85db42] Amazon 上的品項夠多，銷售卻不好。問題出在需求、價格、庫存，還是商品頁本身？該先修哪一項？
 [5b19902a] Amazon Product Opportunity Explorer（品類、相似商品與未滿足需求資料）、賣家的全品項上架報表與 22 個月訂單，在 DuckDB SQL 中以 LESTER / OE 料號串接。
 [a1bf8540] 抓出三個品類的市場需求，用料號比對自家商品並和實際銷售對帳，再依可觸及的需求大小，排出六項修正的優先順序。
 [eb6461c3] <a class="btn btn-dark proj-open" href="category-intelligence.html">閱讀分析 <span>→</span></a>
@@ -34,10 +34,10 @@
 [f12a1a83] <span class="tag tag-lime">分析完成</span><span class="tag">汽車零件</span>
 [49bcb3ea] 隨著電動車普及，盤點哪些燃油車零件還有獲利空間，哪些該停止補貨。
 [b3411db6] 在 DuckDB SQL 中整合車齡存活率（NHTSA、S&amp;P Global Mobility）與電動車趨勢數據（IEA、Cox Automotive），並與 96 個料號的 Amazon 搜尋需求進行交叉比對。
-[e539fbdc] 建立「加碼、觀察、變現、退出」四象限分類；揭露賣家目前多數庫存積壓在需求萎縮的老舊車型，且市場成長最快的 20 條產品線中，有 19 條尚未布局。
+[e539fbdc] 建立「加碼、觀察、變現、退出」四象限分類；發現賣家多數庫存壓在需求萎縮的老舊車型；市場成長最快的 20 條產品線，有 19 條還沒布局。
 [fb048a1c] <a class="btn btn-dark proj-open" href="lifecycle-matrix.html">閱讀分析 <span>→</span></a>
 [79d01f36] <span class="case-kicker">對應：市場規模估算</span>
-[7d5144e2] AI 資料中心造成的電力缺口，能帶動氫能需求？
+[7d5144e2] AI 資料中心造成的電力缺口，能帶動氫能需求嗎？
 [b356f69e] <span class="tag tag-lilac">分析完成</span><span class="tag">氫能市場與設備</span>
 [8b77afa3] AI 資料中心需要電力的速度，比電網能併網的速度快。這會不會帶來燃料電池、電解槽與氫氣的實際需求？供應商該從哪裡切入？
 [57fb90e6] IEA 的資料中心與氫能報告、柏克萊實驗室的電網併網排隊資料，以及燃料電池公司的財報，組成「由上而下需求、由下而上供給」的情境模型。
@@ -72,3 +72,11 @@
 [d0a4fa10] 整合農業部犬貓調查、寵物登記與新生兒統計、台經院市場推估、寵物食品抽驗結果，以及 5 家主流寵物 App Store 資料，進行市場機會估計與競品差異化分析。
 [1498e299] 列出市場機會判斷、競品戰略地圖，以及一套寵物照護 App 的產品與商業落地規劃（目前開發中）。
 [f7a6b788] <a class="btn btn-dark proj-open" href="pet-care.html">閱讀分析 <span>→</span></a>
+[4ef016bf] <span class="kcard-label">全部專案</span><span class="kcard-num">09</span>
+[ea203e46] 整合農業部犬貓調查、寵物登記與新生兒統計、台經院市場推估、寵物食品抽驗結果，以及數家大型業者的寵物 App 在 App Store 的資料，用來估算市場機會、比較競品差異。
+[91010042] 市場機會判斷、競品策略地圖，以及寵物照護 App 的產品與商業規劃（App 開發中）。
+[27b23d7e] Google 如何兼顧 AI 答案與廣告點擊？
+[5329028c] 付費流量在哪一段流失？營收裡有多少是廣告帶來的？
+[b292c686] 燃油車零件該加碼、變現，還是退出？
+[ad4aac3e] 電動車普及後，哪些燃油車零件還有獲利空間？哪些該停止補貨？
+[7b5ad517] 在台灣流行成形前，先找到下一波包款

@@ -72,3 +72,4 @@
 
 [910473f4] <span class="tag tag-orange">競品比價</span><span class="tag ">人機協作</span><span class="tag ">Amazon 美國站</span>
 [1a5d1db4] 產業新聞和規格書由我寫成中英文章與 LinkedIn 輪播圖文，AI 負責審查；每個規格發布前都對照原始資料核對過。
+[618e63a5] <span class="bar" style="--c:var(--gray)"></span><b>加州椰子、連成鞋業、STAYREAL</b><small>視覺設計與電商<br />2016 – 2020</small>
